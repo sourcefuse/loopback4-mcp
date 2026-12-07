@@ -113,7 +113,8 @@
     },
     "swagger-stats-sf": {
       "uuid": "^11.1.1"
-    }
+    },
+    "cross-spawn": "^7.1.0"
   },
   "config": {
     "commitizen": {
